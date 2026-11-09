@@ -12,4 +12,4 @@ Start at the chapter's [README](specs/README.md).
 
 - Every artifact goes into a chapter folder, never directly into the corpus root. `README.md`, `INDEX.md` and a `GLOSSARY.md` are the exceptions.
 - List a chapter here when it is created.
-- Tasks are tracked in Linear, not in this corpus. Specifications are copied there as documents; `.linear.json` maps each file to its document.
+- Tasks are tracked as Sagas, Arcs and Beats in `~/Artifacts/forester/sagas/`, not in this corpus. The files here are the originals.
